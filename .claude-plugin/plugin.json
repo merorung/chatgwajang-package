@@ -1,0 +1,13 @@
+{
+  "name": "chatgwajang",
+  "description": "Personal skills collection: DB migration review, safe migration writing, session handoff",
+  "version": "1.0.0",
+  "repository": "",
+  "license": "MIT",
+  "keywords": [
+    "supabase",
+    "migration",
+    "database",
+    "handoff"
+  ]
+}
